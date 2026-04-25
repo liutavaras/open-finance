@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { useNavigate, useLocation } from 'react-router'
 import { useAuth } from '../context/AuthContext'
-import { Eye, EyeOff, Lock, Mail, User, ArrowRight, Shield } from 'lucide-react'
+import { Eye, EyeOff, Lock, Mail, User, ArrowRight, ArrowLeft, Shield } from 'lucide-react'
 
 export default function AuthPage() {
   const location = useLocation()
@@ -32,6 +32,7 @@ export default function AuthPage() {
   return (
     <div
       style={{
+        position: 'relative',
         minHeight: '100vh',
         background: '#000000',
         display: 'flex',
@@ -40,6 +41,34 @@ export default function AuthPage() {
         padding: '20px',
       }}
     >
+      {/* Back to home */}
+      <button
+        type="button"
+        onClick={() => navigate('/')}
+        className="auth-back-btn"
+        style={{
+          position: 'absolute',
+          top: '24px',
+          left: '24px',
+          display: 'inline-flex',
+          alignItems: 'center',
+          gap: '8px',
+          padding: '10px 14px',
+          background: 'transparent',
+          border: '1px solid #2A2A2A',
+          borderRadius: '10px',
+          color: '#9A9A9A',
+          fontFamily: "'Inter', sans-serif",
+          fontSize: '13px',
+          fontWeight: 500,
+          cursor: 'pointer',
+          transition: 'color 0.2s ease, border-color 0.2s ease, background 0.2s ease',
+        }}
+      >
+        <ArrowLeft size={14} />
+        Back to home
+      </button>
+
       <div style={{ width: '100%', maxWidth: '420px' }}>
         {/* Logo */}
         <div style={{ textAlign: 'center', marginBottom: '48px' }}>
@@ -341,6 +370,11 @@ export default function AuthPage() {
         @keyframes spin {
           from { transform: rotate(0deg); }
           to { transform: rotate(360deg); }
+        }
+        .auth-back-btn:hover {
+          color: #FFFFFF;
+          border-color: #3A3A3A;
+          background: #0A0A0A;
         }
       `}</style>
     </div>
