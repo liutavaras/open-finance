@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 0%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 4%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 4%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 160 100% 42%;
+    --primary-foreground: 0 0% 0%;
+    --secondary: 0 0% 7%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 160 100% 42%;
+    --accent-foreground: 0 0% 0%;
+    --destructive: 16 100% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 16%;
+    --input: 0 0% 16%;
+    --ring: 160 100% 42%;
+    --radius: 0.75rem;
+  }
+
+  body {
+    @apply bg-black text-white antialiased;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Instrument Serif', serif;
+  }
+
+  code, pre, .mono {
+    font-family: 'Space Mono', monospace;
+  }
+}
+
+@layer utilities {
+  .text-brand {
+    color: #00D8A0;
+  }
+  .bg-brand {
+    background-color: #00D8A0;
+  }
+  .border-brand {
+    border-color: #00D8A0;
+  }
+  .text-muted-silver {
+    color: #9A9A9A;
+  }
+  .text-ink {
+    color: #555555;
+  }
+  .bg-void {
+    background-color: #050505;
+  }
+  .bg-deep {
+    background-color: #0A0A0A;
+  }
+  .bg-charcoal {
+    background-color: #111111;
+  }
+  .border-ink {
+    border-color: #2A2A2A;
+  }
+}
